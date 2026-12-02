@@ -13,30 +13,18 @@ jobs:
       contents: write
 
     steps:
+      - uses: actions/checkout@v7
+
       - name: Generate white and gray snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg?color_snake=#ffffff&color_dots=#0d1117,#30363d,#6e7681,#b1bac4,#f0f6fc
+            dist/github-snake.svg?color_snake=#F0F6FC&color_dots=#111824,#30363D,#6E7681,#B1BAC4,#F0F6FC
 
-      - name: Keep the white snake visible in both GitHub themes
-        run: |
-          python3 - <<'PY'
-          from pathlib import Path
-          import xml.etree.ElementTree as ET
-          path = Path("dist/github-snake.svg")
-          ET.register_namespace("", "http://www.w3.org/2000/svg")
-          tree = ET.parse(path)
-          root = tree.getroot()
-          x, y, width, height = root.attrib["viewBox"].split()
-          background = ET.Element("{http://www.w3.org/2000/svg}rect", {
-              "x": x, "y": y, "width": width, "height": height,
-              "rx": "8", "fill": "#0D1117", "id": "space-background",
-          })
-          root.insert(0, background)
-          tree.write(path, encoding="unicode")
-          PY
+      - name: Style real cells and add a pixel eye; retain native fallback
+        continue-on-error: true
+        run: python3 scripts/style_snake.py dist/github-snake.svg
 
       - name: Publish snake to output branch
         uses: crazy-max/ghaction-github-pages@v5

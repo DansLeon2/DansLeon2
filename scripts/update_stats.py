@@ -63,24 +63,23 @@ def text(x, y, value, size=13, fill="#B1BAC4", **attributes):
 
 
 def card(title, description, body):
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="420" height="244" viewBox="0 0 420 244" role="img" aria-labelledby="title desc">'
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="380" height="244" viewBox="0 0 380 244" role="img" aria-labelledby="title desc">'
             f'<title id="title">{escape(title)}</title><desc id="desc">{escape(description)}</desc>'
-            '<rect x=".5" y=".5" width="419" height="243" rx="10" fill="#0D1117" stroke="#30363D"/>'
+            '<rect x=".5" y=".5" width="379" height="243" rx="10" fill="#0D1117" stroke="#30363D"/>'
             '<g font-family="ui-monospace,SFMono-Regular,Consolas,monospace">'
-            f'{text(24, 31, title, 13, "#F0F6FC", letter_spacing=1.4)}'
-            '<path d="M24 46H396" stroke="#30363D"/>' + body + '</g></svg>\n')
+            f'{text(24, 31, title, 14, "#F0F6FC", letter_spacing=1)}'
+            '<path d="M24 46H356" stroke="#30363D"/>' + body + '</g></svg>\n')
 
 
 def render(snapshot):
     ASSETS.mkdir(exist_ok=True)
     date = snapshot["updated_at"]
     repo_count, stars = snapshot["public_repositories"], snapshot["stars"]
-    body = text(24, 94, f"{repo_count:02}", 36, "#F0F6FC") + text(24, 118, "public repositories")
-    body += text(235, 94, f"{stars:02}", 36, "#F0F6FC") + text(235, 118, "stars received")
-    body += '<path d="M24 143H396" stroke="#30363D"/>'
-    body += text(24, 168, "SOURCE  /  GITHUB PUBLIC API", 11)
-    body += text(24, 189, "SCOPE   /  OWNED REPOS, NO FORKS", 11)
-    body += text(24, 221, f"LAST SYNC  {date} UTC", 11)
+    body = text(24, 100, f"{repo_count:02}", 40, "#F0F6FC") + text(24, 127, "public repositories", 14)
+    body += text(218, 100, f"{stars:02}", 40, "#F0F6FC") + text(218, 127, "stars received", 14)
+    body += '<path d="M24 152H356" stroke="#30363D"/>'
+    body += text(24, 185, "PUBLIC API / OWNED REPOS, NO FORKS", 12)
+    body += text(24, 221, f"SYNC  {date} UTC", 13)
     stats = card("DEVELOPER STATISTICS", f"{repo_count} public owned repositories and {stars} stars, updated {date} UTC.", body)
 
     languages = Counter(snapshot["languages"])
@@ -92,15 +91,15 @@ def render(snapshot):
     body = ""
     cursor = 24
     for index, (name, value) in enumerate(entries):
-        width = 372 * value / total if total else 0
+        width = 332 * value / total if total else 0
         body += f'<rect x="{cursor:.3f}" y="63" width="{width:.3f}" height="9" fill="{PALETTE[index]}"/>'
         cursor += width
         y = 101 + index * 17
         body += f'<rect x="24" y="{y - 8}" width="6" height="6" fill="{PALETTE[index]}"/>'
-        body += text(39, y, name, 12) + text(396, y, f"{100 * value / total:.1f}%", 12, text_anchor="end")
+        body += text(39, y, name, 14) + text(356, y, f"{100 * value / total:.1f}%", 14, text_anchor="end")
     if not entries:
         body += text(24, 110, "No public language bytes yet.")
-    body += text(24, 221, f"CODE BYTES / {date} UTC", 11)
+    body += text(24, 221, f"CODE BYTES / {date} UTC", 13)
     language_card = card("LANGUAGE MAP", "Public repository language distribution by GitHub Linguist bytes. " + ", ".join(f"{name}: {value} bytes" for name, value in entries), body)
     for name, content in (("stats.svg", stats), ("languages.svg", language_card), ("stats.json", json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n")):
         destination = ASSETS / name
