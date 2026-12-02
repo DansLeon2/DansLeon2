@@ -30,11 +30,12 @@
 Soy Danny, estudiante de Ingeniería en Software en Ecuador. Me gusta entender cómo encajan las piezas: desde una interfaz hasta su API, la arquitectura que las conecta y el hardware que abre nuevas posibilidades.
 
 ```text
-PLAYER     Danny / DansLeon2
-BASE       Cuenca, Ecuador
-CLASS      Software Engineering Student
-INTERESTS  Full-stack · Arquitectura de software
-           Hardware · Investigación tecnológica
+PLAYER  Danny / DansLeon2
+BASE    Cuenca, Ecuador
+CLASS   Software Engineering
+        Student
+FOCUS   Full-stack · Arquitectura
+        Hardware · Investigación
 ```
 
 Aprendo construyendo: aplicaciones de gestión, herramientas para explorar señales EEG y proyectos universitarios donde el código se encuentra con problemas reales.
