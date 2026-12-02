@@ -8,7 +8,7 @@
   "languages": {
     "TypeScript": 1431493,
     "Java": 721379,
-    "Python": 555000,
+    "Python": 560813,
     "JavaScript": 373603,
     "PLSQL": 106056,
     "CSS": 71844,
@@ -71,7 +71,9 @@
       "name": "DansLeon2",
       "url": "https://github.com/DansLeon2/DansLeon2",
       "stars": 0,
-      "language_bytes": {}
+      "language_bytes": {
+        "Python": 5813
+      }
     },
     {
       "name": "FrontendPrototipo",
