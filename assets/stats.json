@@ -1,0 +1,190 @@
+{
+  "owner": "DansLeon2",
+  "updated_at": "2026-12-02",
+  "source": "https://api.github.com/users/DansLeon2/repos?type=owner&per_page=100",
+  "scope": "Public owned repositories, excluding forks. Language shares are GitHub Linguist bytes, not skill or time.",
+  "public_repositories": 17,
+  "stars": 1,
+  "languages": {
+    "TypeScript": 1431493,
+    "Java": 721379,
+    "Python": 555000,
+    "JavaScript": 373603,
+    "PLSQL": 106056,
+    "CSS": 71844,
+    "HTML": 33351,
+    "Dockerfile": 2355,
+    "Shell": 1830,
+    "SCSS": 1200
+  },
+  "repositories": [
+    {
+      "name": "API-Estado",
+      "url": "https://github.com/DansLeon2/API-Estado",
+      "stars": 0,
+      "language_bytes": {
+        "Java": 5521,
+        "Dockerfile": 329
+      }
+    },
+    {
+      "name": "ApiStaybill",
+      "url": "https://github.com/DansLeon2/ApiStaybill",
+      "stars": 0,
+      "language_bytes": {
+        "Python": 301946,
+        "CSS": 5296,
+        "Java": 3161,
+        "JavaScript": 1231,
+        "HTML": 372
+      }
+    },
+    {
+      "name": "canchasync-backend",
+      "url": "https://github.com/DansLeon2/canchasync-backend",
+      "stars": 0,
+      "language_bytes": {}
+    },
+    {
+      "name": "Cato-Healtheasy",
+      "url": "https://github.com/DansLeon2/Cato-Healtheasy",
+      "stars": 0,
+      "language_bytes": {
+        "JavaScript": 62412,
+        "PLSQL": 53028,
+        "HTML": 360,
+        "CSS": 22
+      }
+    },
+    {
+      "name": "CatoReportes",
+      "url": "https://github.com/DansLeon2/CatoReportes",
+      "stars": 0,
+      "language_bytes": {
+        "TypeScript": 12127,
+        "JavaScript": 3798,
+        "HTML": 360,
+        "CSS": 22
+      }
+    },
+    {
+      "name": "DansLeon2",
+      "url": "https://github.com/DansLeon2/DansLeon2",
+      "stars": 0,
+      "language_bytes": {}
+    },
+    {
+      "name": "FrontendPrototipo",
+      "url": "https://github.com/DansLeon2/FrontendPrototipo",
+      "stars": 0,
+      "language_bytes": {
+        "TypeScript": 63340,
+        "CSS": 1916,
+        "Shell": 632,
+        "HTML": 440
+      }
+    },
+    {
+      "name": "Hola-mundo",
+      "url": "https://github.com/DansLeon2/Hola-mundo",
+      "stars": 0,
+      "language_bytes": {}
+    },
+    {
+      "name": "inventory-master-herramientas",
+      "url": "https://github.com/DansLeon2/inventory-master-herramientas",
+      "stars": 0,
+      "language_bytes": {}
+    },
+    {
+      "name": "mesa-system-network",
+      "url": "https://github.com/DansLeon2/mesa-system-network",
+      "stars": 0,
+      "language_bytes": {
+        "JavaScript": 94485,
+        "HTML": 1736,
+        "CSS": 1702,
+        "Dockerfile": 138
+      }
+    },
+    {
+      "name": "neurosync-care",
+      "url": "https://github.com/DansLeon2/neurosync-care",
+      "stars": 1,
+      "language_bytes": {
+        "Python": 253054,
+        "TypeScript": 157038,
+        "CSS": 31354,
+        "JavaScript": 4799,
+        "HTML": 1087
+      }
+    },
+    {
+      "name": "Nuevo-Udipsai",
+      "url": "https://github.com/DansLeon2/Nuevo-Udipsai",
+      "stars": 0,
+      "language_bytes": {
+        "TypeScript": 1144778,
+        "Java": 499486,
+        "CSS": 24668,
+        "HTML": 23090,
+        "Dockerfile": 1750,
+        "JavaScript": 803,
+        "Shell": 464
+      }
+    },
+    {
+      "name": "repos",
+      "url": "https://github.com/DansLeon2/repos",
+      "stars": 0,
+      "language_bytes": {
+        "TypeScript": 8965,
+        "HTML": 3446,
+        "SCSS": 1200,
+        "CSS": 80
+      }
+    },
+    {
+      "name": "Repositorio-Herramientas",
+      "url": "https://github.com/DansLeon2/Repositorio-Herramientas",
+      "stars": 0,
+      "language_bytes": {
+        "JavaScript": 94485,
+        "HTML": 1736,
+        "CSS": 1702,
+        "Dockerfile": 138
+      }
+    },
+    {
+      "name": "Sistema-Canchas",
+      "url": "https://github.com/DansLeon2/Sistema-Canchas",
+      "stars": 0,
+      "language_bytes": {
+        "JavaScript": 62412,
+        "PLSQL": 53028,
+        "HTML": 360,
+        "CSS": 22
+      }
+    },
+    {
+      "name": "StayBill-Maven-",
+      "url": "https://github.com/DansLeon2/StayBill-Maven-",
+      "stars": 0,
+      "language_bytes": {
+        "Java": 213211
+      }
+    },
+    {
+      "name": "Trabajo-Grupo",
+      "url": "https://github.com/DansLeon2/Trabajo-Grupo",
+      "stars": 0,
+      "language_bytes": {
+        "JavaScript": 49178,
+        "TypeScript": 45245,
+        "CSS": 5060,
+        "Shell": 734,
+        "HTML": 364
+      }
+    }
+  ]
+}
