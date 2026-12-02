@@ -1,6 +1,6 @@
 """Pixel-art procedural originals for Leon D. Anny GitHub profile.
-Install: python -m pip install Pillow
-Run: python source/make_pixel_assets.py
+Install: python -m pip install -r requirements-art.txt
+Run: python scripts/make_pixel_assets.py
 No generative image models; every pixel shape is deterministic/hand-placed.
 """
 from PIL import Image, ImageDraw, ImageFont
