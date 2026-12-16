@@ -24,7 +24,7 @@
 
 <div>
   <a href="docs/COMO_AGREGAR_PROYECTOS.md"><picture>
-    <source media="(max-width: 600px)" srcset="assets/eclipse/tecnologias-mobile.svg">
+    <source media="(max-width: 600px)" width="90%" srcset="assets/eclipse/tecnologias-mobile.svg">
     <img align="left" src="assets/eclipse/tecnologias.svg" width="378" alt="Mi entorno de trabajo. JavaScript, TypeScript, React, Vite y Tailwind CSS. Java, Python, Node.js, NestJS, FastAPI y Spring Boot. PostgreSQL, MySQL, MongoDB, SQLite y Prisma. Docker, Git, GitHub Actions, Maven, Jest, Storybook, Tomcat, .NET, SQL Server, Linux y Arduino/ESP32.">
   </picture></a>
   <a href="assets/stats.json"><img src="assets/languages.svg" width="357" alt="Distribución de lenguajes por bytes en mis repositorios públicos propios, excluidos los forks. Ver datos de GitHub Linguist."></a><br>
