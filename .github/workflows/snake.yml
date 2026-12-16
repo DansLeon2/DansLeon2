@@ -1,35 +1,55 @@
 
-name: Contribution Snake - Monochrome
+name: Contribution Snake · Eclipse
 
 on:
   workflow_dispatch:
   schedule:
     - cron: "0 0 * * *"
 
+concurrency:
+  group: contribution-snake-output
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       contents: write
 
     steps:
       - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
 
-      - name: Generate white and gray snake
-        uses: Platane/snk/svg-only@v3
+      - name: Generate native contribution snake
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg?color_snake=#F0F6FC&color_dots=#111824,#30363D,#6E7681,#B1BAC4,#F0F6FC
+            dist/github-snake-platane.svg?color_snake=#F0F6FC&color_dots=#111824,#30363D,#6E7681,#B1BAC4,#F0F6FC
 
-      - name: Style real cells and add a pixel eye; retain native fallback
-        continue-on-error: true
-        run: python3 scripts/style_snake.py dist/github-snake.svg
+      - name: Style the native animation
+        run: python3 scripts/style_snake.py dist/github-snake-platane.svg dist/github-snake.svg
 
-      - name: Publish snake to output branch
-        uses: crazy-max/ghaction-github-pages@v5
+      - name: Check out existing output history
+        uses: actions/checkout@v7
         with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ref: output
+          path: published-snake
+
+      - name: Update the two snake files
+        working-directory: published-snake
+        run: |
+          for file in github-snake.svg github-snake-platane.svg; do
+            cp --remove-destination --no-target-directory "../dist/$file" "$file"
+          done
+          git add -- github-snake.svg github-snake-platane.svg
+          if git diff --cached --quiet; then
+            echo 'Snake is up to date.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: refresh contribution snake'
+          git push origin HEAD:refs/heads/output

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="266" viewBox="0 0 380 266" role="img" xml:lang="es" aria-labelledby="title desc">
+<title id="title">Actividad semanal</title><desc id="desc">Semanas completas de lunes a domingo, escala de cero a siete días. 2026-08-24 a 2026-08-30, 0 días activos. 2026-08-31 a 2026-09-06, 0 días activos. 2026-09-07 a 2026-09-13, 0 días activos. 2026-09-14 a 2026-09-20, 0 días activos. 2026-09-21 a 2026-09-27, 1 día activo. 2026-09-28 a 2026-10-04, 1 día activo. 2026-10-05 a 2026-10-11, 3 días activos. 2026-10-12 a 2026-10-18, 2 días activos. 2026-10-19 a 2026-10-25, 1 día activo. 2026-10-26 a 2026-11-01, 0 días activos. 2026-11-02 a 2026-11-08, 2 días activos. 2026-11-09 a 2026-11-15, 2 días activos. 2026-11-16 a 2026-11-22, 0 días activos. 2026-11-23 a 2026-11-29, 0 días activos. 2026-11-30 a 2026-12-06, 2 días activos. 2026-12-07 a 2026-12-13, 0 días activos</desc>
+<rect x="1" y="1" width="378" height="264" rx="18" fill="#0B0D12" stroke="#303644"/>
+<g aria-hidden="true" fill="none" stroke-width="1.5"><circle cx="347" cy="34" r="10" stroke="#465060"/><path d="M347 24a10 10 0 0 1 0 20" stroke="#B2A6F5"/></g>
+<g font-family="Inter,Segoe UI,Arial,sans-serif"><text x="22" y="39" fill="#F1F0EE" font-size="25" font-weight="650">Actividad semanal</text><text x="22" y="64" fill="#ADB5C5" font-size="16">Días con contribuciones · 16 semanas</text><path d="M22 78H358M22 228H358" stroke="#292F3B"/>
+<text x="27" y="195" fill="#ADB5C5" font-size="15" text-anchor="end">0</text><path d="M40 190H358" stroke="#2B3240"/>
+<text x="27" y="167" fill="#ADB5C5" font-size="15" text-anchor="end">2</text><path d="M40 162H358" stroke="#2B3240"/>
+<text x="27" y="139" fill="#ADB5C5" font-size="15" text-anchor="end">4</text><path d="M40 134H358" stroke="#2B3240"/>
+<text x="27" y="97" fill="#ADB5C5" font-size="15" text-anchor="end">7</text><path d="M40 92H358" stroke="#2B3240"/>
+<g><title>2026-08-24 a 2026-08-30, 0 días activos</title><path d="M46 190h6" stroke="#B2A6F5" stroke-width="2" stroke-linecap="round"/></g>
+<g><title>2026-08-31 a 2026-09-06, 0 días activos</title><path d="M66 190h6" stroke="#B2A6F5" stroke-width="2" stroke-linecap="round"/></g>
+<g><title>2026-09-07 a 2026-09-13, 0 días activos</title><path d="M86 190h6" stroke="#B2A6F5" stroke-width="2" stroke-linecap="round"/></g>
+<g><title>2026-09-14 a 2026-09-20, 0 días activos</title><path d="M106 190h6" stroke="#B2A6F5" stroke-width="2" stroke-linecap="round"/></g>
+<g><title>2026-09-21 a 2026-09-27, 1 día activo</title><rect x="123" y="176" width="12" height="14" rx="3" fill="#A2CAED"/></g>
+<g><title>2026-09-28 a 2026-10-04, 1 día activo</title><rect x="143" y="176" width="12" height="14" rx="3" fill="#A2CAED"/></g>
+<g><title>2026-10-05 a 2026-10-11, 3 días activos</title><rect x="163" y="148" width="12" height="42" rx="3" fill="#A2CAED"/></g>
+<g><title>2026-10-12 a 2026-10-18, 2 días activos</title><rect x="183" y="162" width="12" height="28" rx="3" fill="#A2CAED"/></g>
+<g><title>2026-10-19 a 2026-10-25, 1 día activo</title><rect x="203" y="176" width="12" height="14" rx="3" fill="#A2CAED"/></g>
+<g><title>2026-10-26 a 2026-11-01, 0 días activos</title><path d="M226 190h6" stroke="#B2A6F5" stroke-width="2" stroke-linecap="round"/></g>
+<g><title>2026-11-02 a 2026-11-08, 2 días activos</title><rect x="243" y="162" width="12" height="28" rx="3" fill="#A2CAED"/></g>
+<g><title>2026-11-09 a 2026-11-15, 2 días activos</title><rect x="263" y="162" width="12" height="28" rx="3" fill="#A2CAED"/></g>
+<g><title>2026-11-16 a 2026-11-22, 0 días activos</title><path d="M286 190h6" stroke="#B2A6F5" stroke-width="2" stroke-linecap="round"/></g>
+<g><title>2026-11-23 a 2026-11-29, 0 días activos</title><path d="M306 190h6" stroke="#B2A6F5" stroke-width="2" stroke-linecap="round"/></g>
+<g><title>2026-11-30 a 2026-12-06, 2 días activos</title><rect x="323" y="162" width="12" height="28" rx="3" fill="#A2CAED"/></g>
+<g><title>2026-12-07 a 2026-12-13, 0 días activos</title><path d="M346 190h6" stroke="#B2A6F5" stroke-width="2" stroke-linecap="round"/></g>
+<text x="41" y="214" fill="#ADB5C5" font-size="15" text-anchor="start">24 ago</text><text x="209" y="214" fill="#ADB5C5" font-size="15" text-anchor="middle">19 oct</text><text x="358" y="214" fill="#ADB5C5" font-size="15" text-anchor="end">7 dic</text><text x="22" y="252" fill="#ADB5C5" font-size="15">24 ago 2026 – 13 dic 2026 · lun–dom</text></g></svg>

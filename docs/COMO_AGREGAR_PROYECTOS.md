@@ -1,48 +1,50 @@
 # Mantener el perfil de Leon D. Anny
 
-El contenido principal vive en `README.md`. El alias de presentación es Leon D. Anny; la cuenta y todas las URLs siguen siendo `DansLeon2`.
+El perfil público lee el `README.md` de la rama `main`. Para revisar la entrega descargable, descomprime el ZIP y abre **Vista.html**. Puedes alternar el tema, pausar la portada y desplegar Breakout. Las imágenes del paquete se abren sin conexión.
 
-## Añadir una misión
+## Editar proyectos y tecnologías
 
-1. Comprueba que el repositorio existe, es público y contiene el código de las funciones que vas a describir.
-2. Añade un bloque de Markdown dentro de `active-quests/`: título enlazado, un párrafo breve y una línea `<samp>` con las tecnologías realmente utilizadas.
-3. Mantén dos o tres proyectos visibles. Prioriza el trabajo sustancial y evita repetir variantes del mismo proyecto.
-4. Distingue `Planned`, prototipo y funcionalidad implementada. Una idea sin repositorio no lleva un enlace inventado.
-5. Revisa el perfil publicado a 390 px y en escritorio, en claro y oscuro.
+Las dos tarjetas principales enlazan al laboratorio universitario de EEG NeuroSync Care y a la aplicación de escritorio StayBill. Esta última usa Java Swing, Maven y MySQL. El enlace a ApiStaybill lleva a la versión cliente-servidor. Los proyectos secundarios tienen enlaces de texto que se pueden editar directamente en el README.
 
-StayBill es una propuesta futura de base reutilizable de facturación. Cuando se publique ese nuevo proyecto, comprueba su URL y sustituye la nota `Planned` por una descripción basada en su código. Los repositorios históricos con nombres parecidos no son automáticamente esa nueva propuesta.
+Antes de destacar otro proyecto, comprueba su visibilidad pública, lee la descripción y localiza en el código la función que quieres mencionar. Edita el texto alternativo y el destino junto con la tarjeta. El inventario presenta el entorno de trabajo declarado por Leon. Los nombres que aparecen en cada tarjeta de proyecto se comprueban por separado en sus dependencias.
 
-Nunca publiques enlaces, nombres, capturas o código de proyectos privados sin una autorización específica. No cambies la visibilidad de otros repositorios como parte de este mantenimiento.
+El contenido, las ondas de EEG, la llave y la composición del inventario se editan en `scripts/build_portfolio.py`. Los contornos de los iconos y sus créditos están en `scripts/portfolio-icons/`. Desde la raíz, genera los archivos de escritorio y móvil con:
 
-## Tecnologías
-
-Los badges locales están en `assets/inventory/`. Añade tecnologías solo cuando existan dependencias o código que las respalden. Conserva el mismo tamaño y la paleta monocromática; el badge debe enlazar a un proyecto público pertinente. Los intereses en hardware no equivalen a experiencia demostrada con una placa concreta.
-
-## Regenerar el pixel art
-
-Desde la raíz del repositorio:
-
-```powershell
-python -m pip install -r requirements-art.txt
-python scripts/make_pixel_assets.py
-python scripts/build_terminal.py
+```sh
+python scripts/build_portfolio.py
 ```
 
-El generador dibuja escenas originales a baja resolución, escala con vecino más próximo y cuantiza a seis colores. No usa modelos generativos. El código funciona en Windows y Linux y no depende de fuentes instaladas en una ruta específica.
+## Portada y movimiento
 
-Se generan hero, divisor opcional y footer. El divisor puede usarse una vez; el README actual prioriza solo hero y footer para reducir distracciones. La demostración de serpiente del paquete original queda fuera del repositorio y no se genera con este script.
+La ilustración base se guarda en `art/eclipse/paisaje.jpg`. Se editó la referencia del autor para dejar un sombrero de paja en la roca y una bandera pequeña a su lado. El paisaje, el texto, el sombrero, el mástil y la bandera forman una capa fija. Seis trazos de polvo recorren el disco en un ciclo de 12 segundos. Su trayectoria, fase y brillo están en `scripts/build_cover.py`.
 
-El terminal tiene dos SVG editables y un generador: `06_terminal_profile.svg` y `06_terminal_profile_mobile.svg`. El elemento `picture` elige la variante móvil hasta 600 px. Revisa ambas al modificar campos para evitar texto pequeño o cortado.
+```sh
+python scripts/build_cover.py
+```
 
-## Estadísticas y contribuciones
+Este generador produce los cuatro SVG autocontenidos en `assets/eclipse/`. Los archivos `portada-quieta.svg` y `portada-movil-quieta.svg` comparten el encuadre de sus variantes animadas. El elemento `picture` del README selecciona la disposición móvil a 600 px y ofrece la variante quieta al navegador cuando el lector prefiere movimiento reducido.
 
-- `Profile Statistics - Monochrome` actualiza diariamente los SVG y `assets/stats.json`. Usa la API pública, excluye forks y repositorios privados y conserva el último resultado si la consulta falla. Los porcentajes son bytes de GitHub Linguist, no tiempo ni nivel de dominio.
-- `Contribution Snake - Monochrome` conserva Platane/snk, su programación diaria y el token automático de Actions. El postprocesador `scripts/style_snake.py` añade contraste, una cabeza blanca con ojo y cola plata sin modificar fechas, celdas de contribución ni la trayectoria calculada.
-- La versión principal se sirve desde `output/github-snake.svg`. `output/github-snake-platane.svg` conserva la salida nativa de Platane como fallback. Si el postprocesador falla, la publicación continúa con el SVG nativo generado en esa ejecución.
-- El token de cada workflow limita la escritura a contenidos de este repositorio. No hace falta añadir un PAT ni otro workflow de serpiente.
+## Datos y juegos
 
-Antes de publicar, valida enlaces, carga y reproducción de imágenes; revisa las dos ejecuciones en Actions. Los GIFs pueden mostrar controles de reproducción por una preferencia del visitante de GitHub. La cuadrícula nativa de GitHub conserva su propio diseño; la serpiente vive en el README.
+- **Lenguajes.** `scripts/update_stats.py` agrega los bytes de GitHub Linguist de repositorios públicos propios y excluye los forks. Se pueden comprobar los datos por repositorio en [stats.json](../assets/stats.json).
+- **Actividad.** La fuente es el calendario que GitHub muestra a visitantes anónimos. [calendar.json](../assets/calendar.json) guarda las fechas y sus recuentos. La gráfica cuenta días distintos con al menos una contribución en cada una de las últimas 16 semanas completas, de lunes a domingo.
+- **Snake.** Platane calcula el recorrido sobre el calendario de la cuenta. El flujo existente actualiza `output/github-snake.svg` y `output/github-snake-platane.svg`. El README carga el primero desde la rama de salida. El ZIP incluye una copia local para verlo sin conexión.
+- **Breakout.** Cada ladrillo representa una fecha con actividad en una ventana de trece semanas. El generador simula rebotes en la paleta, paredes y ladrillos, y registra el instante del impacto. El juego comparte la instantánea de fechas con la gráfica semanal.
 
-## Publicar cambios
+Para actualizar los datos y rehacer el juego localmente, ejecuta en orden:
 
-Comprueba `git status`, sincroniza `main`, crea una rama y realiza commits de cambios reales. Publica sin forzar el historial. Conserva los recursos antiguos mientras haya enlaces que puedan depender de ellos.
+```sh
+python scripts/update_stats.py
+python scripts/build_breakout.py assets/calendar.json assets/eclipse/breakout.svg
+python -m unittest discover -s tests
+```
+
+Los dos flujos de GitHub Actions admiten ejecución manual y actualizaciones programadas. El de estadísticas conserva en `main` las tarjetas, sus datos y Breakout. El de Snake escribe los dos SVG en la rama `output`. Revisa ambos flujos si cambia el formato del calendario de GitHub o el SVG nativo de Platane.
+
+## Redes pendientes
+
+El perfil permite añadir LinkedIn, X, Discord y YouTube cuando el autor confirme una URL de destino. En Discord conviene especificar si el destino es un usuario o una invitación a un servidor. Añade cada enlace al README cuando esté confirmado.
+
+## Comprobar la presentación
+
+Abre el perfil de GitHub en escritorio y a 390 px de ancho. Comprueba ambos temas, la portada con movimiento reducido, la lectura de las tarjetas, los dos juegos y los enlaces. En el ZIP, las cuatro capturas de la versión revisada están en la carpeta **Capturas**.
