@@ -1,6 +1,6 @@
 {
   "owner": "DansLeon2",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "source": "https://api.github.com/users/DansLeon2/repos?type=owner&per_page=100",
   "scope": "Repositorios públicos propios, excluidos los forks. Distribución por bytes de GitHub Linguist.",
   "public_repositories": 17,
@@ -8,7 +8,7 @@
   "languages": {
     "TypeScript": 1431493,
     "Java": 721379,
-    "Python": 573962,
+    "Python": 624846,
     "JavaScript": 373603,
     "PLSQL": 106056,
     "CSS": 71844,
@@ -72,7 +72,7 @@
       "url": "https://github.com/DansLeon2/DansLeon2",
       "stars": 0,
       "language_bytes": {
-        "Python": 18962
+        "Python": 69846
       }
     },
     {
