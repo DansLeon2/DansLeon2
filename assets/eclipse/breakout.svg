@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 736 257" width="736" height="257" role="img" aria-labelledby="arcade-title arcade-desc">
   <title id="arcade-title">Breakout de contribuciones</title>
-  <desc id="arcade-desc">Calendario de @DansLeon2 del 2026-09-28 al 2026-12-23. Las columnas son semanas y las filas van de lunes a domingo. Cada ladrillo es un día con actividad. El color indica la cantidad y la bola retira cada ladrillo al tocarlo.</desc>
+  <desc id="arcade-desc">Calendario de @DansLeon2 del 2026-09-28 al 2026-12-24. Las columnas son semanas y las filas van de lunes a domingo. Cada ladrillo es un día con actividad. El color indica la cantidad y la bola retira cada ladrillo al tocarlo.</desc>
   <style>
 :root {
   --sky:#101421; --wall:#3b4b62; --mark:#283546; --ink:#d9e4f1; --soft:#a2b4c8;
@@ -43,7 +43,7 @@ text {font-family:Consolas,'Liberation Mono',monospace;fill:var(--soft);font-siz
 @keyframes hit-2026-11-13{from{opacity:1}76.0634382%,to{opacity:0}}
 @keyframes hit-2026-10-05{from{opacity:1}84.3036109%,to{opacity:0}}</style>
   <rect class="field" width="736" height="257" rx="9" fill="#101421" />
-  <text class="date" x="28" y="20">2026-09-28 — 2026-12-23</text>
+  <text class="date" x="28" y="20">2026-09-28 — 2026-12-24</text>
   <text x="708" y="20" text-anchor="end">13 SEMANAS</text>
   <path class="wall" d="M28 223V31H708V223" />
   <text class="weekday" x="15" y="53" text-anchor="middle">L</text>
@@ -196,6 +196,7 @@ text {font-family:Consolas,'Liberation Mono',monospace;fill:var(--soft);font-siz
   <rect class="slot" data-date="2026-12-21" x="666" y="49" width="4" height="2" />
   <rect class="slot" data-date="2026-12-22" x="666" y="66" width="4" height="2" />
   <rect class="slot" data-date="2026-12-23" x="666" y="83" width="4" height="2" />
+  <rect class="slot" data-date="2026-12-24" x="666" y="100" width="4" height="2" />
   <g id="paddle" transform="translate(368 216)">
     <path class="paddle-base" d="M-30 0H30l3 3v3h-66V3Z" />
     <rect class="ice" x="-28" y="0" width="56" height="2" />
