@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 736 257" width="736" height="257" role="img" aria-labelledby="arcade-title arcade-desc">
   <title id="arcade-title">Breakout de contribuciones</title>
-  <desc id="arcade-desc">Calendario de @DansLeon2 del 2026-09-28 al 2026-12-27. Las columnas son semanas y las filas van de lunes a domingo. Cada ladrillo es un día con actividad. El color indica la cantidad y la bola retira cada ladrillo al tocarlo.</desc>
+  <desc id="arcade-desc">Calendario de @DansLeon2 del 2026-10-05 al 2026-12-28. Las columnas son semanas y las filas van de lunes a domingo. Cada ladrillo es un día con actividad. El color indica la cantidad y la bola retira cada ladrillo al tocarlo.</desc>
   <style>
 :root {
   --sky:#101421; --wall:#3b4b62; --mark:#283546; --ink:#d9e4f1; --soft:#a2b4c8;
@@ -25,25 +25,24 @@ text {font-family:Consolas,'Liberation Mono',monospace;fill:var(--soft);font-siz
 @media (prefers-reduced-motion:reduce) {
   .brick,#paddle,#ball {animation:none!important}
 }
-:root{--run:22.3420233s}
-@keyframes ball-flight{0.0000000%{transform:translate(368.000px,212.500px)}4.3070007%{transform:translate(493.500px,90.347px)}6.2760966%{transform:translate(436.123px,34.500px)}8.3211169%{transform:translate(376.534px,92.500px)}9.4891290%{transform:translate(342.500px,59.373px)}10.3661372%{transform:translate(368.055px,34.500px)}16.6422338%{transform:translate(550.932px,212.500px)}19.9961011%{transform:translate(613.841px,91.500px)}23.3499683%{transform:translate(676.750px,212.500px)}28.3634646%{transform:translate(526.699px,74.500px)}33.3769609%{transform:translate(376.647px,212.500px)}38.0936987%{transform:translate(227.839px,91.500px)}39.2138136%{transform:translate(192.500px,120.235px)}42.8104364%{transform:translate(305.970px,212.500px)}46.7143788%{transform:translate(186.038px,108.500px)}50.6183212%{transform:translate(66.106px,212.500px)}53.8257868%{transform:translate(114.782px,91.500px)}57.0332525%{transform:translate(163.457px,212.500px)}60.0663430%{transform:translate(76.038px,125.500px)}61.6116568%{transform:translate(31.500px,169.825px)}63.0994335%{transform:translate(74.380px,212.500px)}66.6414549%{transform:translate(115.610px,74.500px)}70.1834764%{transform:translate(156.840px,212.500px)}74.9453331%{transform:translate(308.006px,91.500px)}76.0634382%{transform:translate(343.500px,119.911px)}79.7071898%{transform:translate(227.828px,212.500px)}84.3036109%{transform:translate(123.390px,57.500px)}88.3477936%{transform:translate(31.500px,193.877px)}88.9000320%{transform:translate(44.048px,212.500px)}90.0189996%{transform:translate(44.048px,212.500px)}97.9858583%{transform:translate(368.000px,212.500px)}100.0000000%{transform:translate(368.000px,212.500px)}}
-@keyframes paddle-track{0.0000000%{transform:translate(368.000px,216.000px)}2.9956021%{transform:translate(368.000px,216.000px)}14.4787434%{transform:translate(550.932px,216.000px)}16.6422338%{transform:translate(550.932px,216.000px)}17.8496260%{transform:translate(550.932px,216.000px)}22.4779628%{transform:translate(675.000px,216.000px)}23.3499683%{transform:translate(675.000px,216.000px)}25.1548270%{transform:translate(675.000px,216.000px)}32.0734519%{transform:translate(376.647px,216.000px)}33.3769609%{transform:translate(376.647px,216.000px)}35.0749865%{transform:translate(376.647px,216.000px)}41.5840846%{transform:translate(305.970px,216.000px)}42.8104364%{transform:translate(305.970px,216.000px)}44.2158557%{transform:translate(305.970px,216.000px)}49.6032961%{transform:translate(66.106px,216.000px)}50.6183212%{transform:translate(66.106px,216.000px)}51.7730088%{transform:translate(66.106px,216.000px)}56.1993114%{transform:translate(163.457px,216.000px)}57.0332525%{transform:translate(163.457px,216.000px)}58.1251651%{transform:translate(163.457px,216.000px)}62.3108300%{transform:translate(74.380px,216.000px)}63.0994335%{transform:translate(74.380px,216.000px)}64.3745612%{transform:translate(74.380px,216.000px)}69.2625508%{transform:translate(156.840px,216.000px)}70.1834764%{transform:translate(156.840px,216.000px)}71.8977448%{transform:translate(156.840px,216.000px)}78.4691071%{transform:translate(227.828px,216.000px)}79.7071898%{transform:translate(227.828px,216.000px)}81.3619014%{transform:translate(227.828px,216.000px)}87.7049625%{transform:translate(61.000px,216.000px)}88.9000320%{transform:translate(61.000px,216.000px)}90.0189996%{transform:translate(61.000px,216.000px)}97.9858583%{transform:translate(368.000px,216.000px)}100.0000000%{transform:translate(368.000px,216.000px)}}
-@keyframes hit-2026-12-02{from{opacity:1}4.3070007%,to{opacity:0}}
-@keyframes hit-2026-11-12{from{opacity:1}8.3211169%,to{opacity:0}}
-@keyframes hit-2026-11-03{from{opacity:1}9.4891290%,to{opacity:0}}
-@keyframes hit-2026-12-16{from{opacity:1}19.9961011%,to{opacity:0}}
-@keyframes hit-2026-12-01{from{opacity:1}28.3634646%,to{opacity:0}}
-@keyframes hit-2026-10-21{from{opacity:1}38.0936987%,to{opacity:0}}
-@keyframes hit-2026-10-16{from{opacity:1}39.2138136%,to{opacity:0}}
-@keyframes hit-2026-10-15{from{opacity:1}46.7143788%,to{opacity:0}}
-@keyframes hit-2026-10-07{from{opacity:1}53.8257868%,to{opacity:0}}
-@keyframes hit-2026-10-02{from{opacity:1}60.0663430%,to{opacity:0}}
-@keyframes hit-2026-10-06{from{opacity:1}66.6414549%,to{opacity:0}}
-@keyframes hit-2026-11-04{from{opacity:1}74.9453331%,to{opacity:0}}
-@keyframes hit-2026-11-13{from{opacity:1}76.0634382%,to{opacity:0}}
-@keyframes hit-2026-10-05{from{opacity:1}84.3036109%,to{opacity:0}}</style>
+:root{--run:26.3591184s}
+@keyframes ball-flight{0.0000000%{transform:translate(368.000px,212.500px)}2.2945765%{transform:translate(300.558px,125.500px)}4.5891529%{transform:translate(233.116px,212.500px)}7.2433666%{transform:translate(142.500px,123.045px)}8.1793419%{transform:translate(174.455px,91.500px)}11.7695309%{transform:translate(297.026px,212.500px)}15.7844912%{transform:translate(443.500px,87.421px)}17.4832357%{transform:translate(381.526px,34.500px)}19.3450047%{transform:translate(313.605px,92.500px)}19.9235035%{transform:translate(292.500px,74.478px)}21.2067737%{transform:translate(339.316px,34.500px)}26.9204785%{transform:translate(547.765px,212.500px)}30.1983683%{transform:translate(472.371px,74.500px)}33.4762582%{transform:translate(396.977px,212.500px)}37.0428956%{transform:translate(275.999px,91.500px)}40.6095330%{transform:translate(155.020px,212.500px)}43.6519768%{transform:translate(73.397px,91.500px)}45.2136311%{transform:translate(31.500px,153.608px)}46.6944207%{transform:translate(71.227px,212.500px)}49.0437261%{transform:translate(114.659px,108.500px)}51.3930315%{transform:translate(158.091px,212.500px)}54.7731875%{transform:translate(72.936px,74.500px)}56.4179834%{transform:translate(31.500px,141.651px)}58.1533435%{transform:translate(75.218px,212.500px)}61.3874537%{transform:translate(68.354px,57.500px)}64.6215640%{transform:translate(61.490px,212.500px)}74.9896938%{transform:translate(543.500px,89.740px)}79.6551545%{transform:translate(326.605px,34.500px)}86.0029256%{transform:translate(31.500px,109.659px)}94.6887450%{transform:translate(435.300px,212.500px)}95.6371834%{transform:translate(435.300px,212.500px)}98.2928109%{transform:translate(368.000px,212.500px)}100.0000000%{transform:translate(368.000px,212.500px)}}
+@keyframes paddle-track{0.0000000%{transform:translate(368.000px,216.000px)}0.8260475%{transform:translate(368.000px,216.000px)}3.9925630%{transform:translate(233.116px,216.000px)}4.5891529%{transform:translate(233.116px,216.000px)}5.8816210%{transform:translate(233.116px,216.000px)}10.8360818%{transform:translate(297.026px,216.000px)}11.7695309%{transform:translate(297.026px,216.000px)}14.4967015%{transform:translate(297.026px,216.000px)}24.9508553%{transform:translate(547.765px,216.000px)}26.9204785%{transform:translate(547.765px,216.000px)}28.1005188%{transform:translate(547.765px,216.000px)}32.6240068%{transform:translate(396.977px,216.000px)}33.4762582%{transform:translate(396.977px,216.000px)}34.7602476%{transform:translate(396.977px,216.000px)}39.6822072%{transform:translate(155.020px,216.000px)}40.6095330%{transform:translate(155.020px,216.000px)}41.7048128%{transform:translate(155.020px,216.000px)}45.9033853%{transform:translate(71.227px,216.000px)}46.6944207%{transform:translate(71.227px,216.000px)}47.5401706%{transform:translate(71.227px,216.000px)}50.7822121%{transform:translate(158.091px,216.000px)}51.3930315%{transform:translate(158.091px,216.000px)}52.6098877%{transform:translate(158.091px,216.000px)}57.2745029%{transform:translate(75.218px,216.000px)}58.1533435%{transform:translate(75.218px,216.000px)}59.3176232%{transform:translate(75.218px,216.000px)}63.7806953%{transform:translate(61.490px,216.000px)}64.6215640%{transform:translate(61.490px,216.000px)}70.0336566%{transform:translate(61.490px,216.000px)}90.7800115%{transform:translate(435.300px,216.000px)}94.6887450%{transform:translate(435.300px,216.000px)}95.6371834%{transform:translate(435.300px,216.000px)}98.2928109%{transform:translate(368.000px,216.000px)}100.0000000%{transform:translate(368.000px,216.000px)}}
+@keyframes hit-2026-11-13{from{opacity:1}2.2945765%,to{opacity:0}}
+@keyframes hit-2026-10-16{from{opacity:1}7.2433666%,to{opacity:0}}
+@keyframes hit-2026-10-21{from{opacity:1}8.1793419%,to{opacity:0}}
+@keyframes hit-2026-12-02{from{opacity:1}15.7844912%,to{opacity:0}}
+@keyframes hit-2026-11-12{from{opacity:1}19.3450047%,to{opacity:0}}
+@keyframes hit-2026-11-03{from{opacity:1}19.9235035%,to{opacity:0}}
+@keyframes hit-2026-12-01{from{opacity:1}30.1983683%,to{opacity:0}}
+@keyframes hit-2026-11-04{from{opacity:1}37.0428956%,to{opacity:0}}
+@keyframes hit-2026-10-07{from{opacity:1}43.6519768%,to{opacity:0}}
+@keyframes hit-2026-10-15{from{opacity:1}49.0437261%,to{opacity:0}}
+@keyframes hit-2026-10-06{from{opacity:1}54.7731875%,to{opacity:0}}
+@keyframes hit-2026-10-05{from{opacity:1}61.3874537%,to{opacity:0}}
+@keyframes hit-2026-12-16{from{opacity:1}74.9896938%,to{opacity:0}}</style>
   <rect class="field" width="736" height="257" rx="9" fill="#101421" />
-  <text class="date" x="28" y="20">2026-09-28 — 2026-12-27</text>
+  <text class="date" x="28" y="20">2026-10-05 — 2026-12-28</text>
   <text x="708" y="20" text-anchor="end">13 SEMANAS</text>
   <path class="wall" d="M28 223V31H708V223" />
   <text class="weekday" x="15" y="53" text-anchor="middle">L</text>
@@ -53,153 +52,143 @@ text {font-family:Consolas,'Liberation Mono',monospace;fill:var(--soft);font-siz
   <text class="weekday" x="15" y="121" text-anchor="middle">V</text>
   <text class="weekday" x="15" y="138" text-anchor="middle">S</text>
   <text class="weekday" x="15" y="155" text-anchor="middle">D</text>
-  <rect class="slot" data-date="2026-09-28" x="66" y="49" width="4" height="2" />
-  <rect class="slot" data-date="2026-09-29" x="66" y="66" width="4" height="2" />
-  <rect class="slot" data-date="2026-09-30" x="66" y="83" width="4" height="2" />
-  <rect class="slot" data-date="2026-10-01" x="66" y="100" width="4" height="2" />
-  <g class="brick" data-date="2026-10-02" data-count="2" style="animation-name:hit-2026-10-02">
-    <title>2026-10-02 · 2 contribuciones</title>
-    <rect x="47" y="113" width="42" height="9" rx="1" fill="var(--l2)" />
-    <path class="edge" d="M49 114.5h38" />
-  </g>
-  <rect class="slot" data-date="2026-10-03" x="66" y="134" width="4" height="2" />
-  <rect class="slot" data-date="2026-10-04" x="66" y="151" width="4" height="2" />
   <g class="brick" data-date="2026-10-05" data-count="3" style="animation-name:hit-2026-10-05">
     <title>2026-10-05 · 3 contribuciones</title>
-    <rect x="97" y="45" width="42" height="9" rx="1" fill="var(--l2)" />
-    <path class="edge" d="M99 46.5h38" />
+    <rect x="47" y="45" width="42" height="9" rx="1" fill="var(--l2)" />
+    <path class="edge" d="M49 46.5h38" />
   </g>
   <g class="brick" data-date="2026-10-06" data-count="4" style="animation-name:hit-2026-10-06">
     <title>2026-10-06 · 4 contribuciones</title>
-    <rect x="97" y="62" width="42" height="9" rx="1" fill="var(--l2)" />
-    <path class="edge" d="M99 63.5h38" />
+    <rect x="47" y="62" width="42" height="9" rx="1" fill="var(--l2)" />
+    <path class="edge" d="M49 63.5h38" />
   </g>
   <g class="brick" data-date="2026-10-07" data-count="1" style="animation-name:hit-2026-10-07">
     <title>2026-10-07 · 1 contribución</title>
-    <rect x="97" y="79" width="42" height="9" rx="1" fill="var(--l1)" />
-    <path class="edge" d="M99 80.5h38" />
+    <rect x="47" y="79" width="42" height="9" rx="1" fill="var(--l1)" />
+    <path class="edge" d="M49 80.5h38" />
   </g>
-  <rect class="slot" data-date="2026-10-08" x="116" y="100" width="4" height="2" />
-  <rect class="slot" data-date="2026-10-09" x="116" y="117" width="4" height="2" />
-  <rect class="slot" data-date="2026-10-10" x="116" y="134" width="4" height="2" />
-  <rect class="slot" data-date="2026-10-11" x="116" y="151" width="4" height="2" />
-  <rect class="slot" data-date="2026-10-12" x="166" y="49" width="4" height="2" />
-  <rect class="slot" data-date="2026-10-13" x="166" y="66" width="4" height="2" />
-  <rect class="slot" data-date="2026-10-14" x="166" y="83" width="4" height="2" />
+  <rect class="slot" data-date="2026-10-08" x="66" y="100" width="4" height="2" />
+  <rect class="slot" data-date="2026-10-09" x="66" y="117" width="4" height="2" />
+  <rect class="slot" data-date="2026-10-10" x="66" y="134" width="4" height="2" />
+  <rect class="slot" data-date="2026-10-11" x="66" y="151" width="4" height="2" />
+  <rect class="slot" data-date="2026-10-12" x="116" y="49" width="4" height="2" />
+  <rect class="slot" data-date="2026-10-13" x="116" y="66" width="4" height="2" />
+  <rect class="slot" data-date="2026-10-14" x="116" y="83" width="4" height="2" />
   <g class="brick" data-date="2026-10-15" data-count="7" style="animation-name:hit-2026-10-15">
     <title>2026-10-15 · 7 contribuciones</title>
-    <rect x="147" y="96" width="42" height="9" rx="1" fill="var(--l3)" />
-    <path class="edge" d="M149 97.5h38" />
+    <rect x="97" y="96" width="42" height="9" rx="1" fill="var(--l3)" />
+    <path class="edge" d="M99 97.5h38" />
   </g>
   <g class="brick" data-date="2026-10-16" data-count="1" style="animation-name:hit-2026-10-16">
     <title>2026-10-16 · 1 contribución</title>
-    <rect x="147" y="113" width="42" height="9" rx="1" fill="var(--l1)" />
-    <path class="edge" d="M149 114.5h38" />
+    <rect x="97" y="113" width="42" height="9" rx="1" fill="var(--l1)" />
+    <path class="edge" d="M99 114.5h38" />
   </g>
-  <rect class="slot" data-date="2026-10-17" x="166" y="134" width="4" height="2" />
-  <rect class="slot" data-date="2026-10-18" x="166" y="151" width="4" height="2" />
-  <rect class="slot" data-date="2026-10-19" x="216" y="49" width="4" height="2" />
-  <rect class="slot" data-date="2026-10-20" x="216" y="66" width="4" height="2" />
+  <rect class="slot" data-date="2026-10-17" x="116" y="134" width="4" height="2" />
+  <rect class="slot" data-date="2026-10-18" x="116" y="151" width="4" height="2" />
+  <rect class="slot" data-date="2026-10-19" x="166" y="49" width="4" height="2" />
+  <rect class="slot" data-date="2026-10-20" x="166" y="66" width="4" height="2" />
   <g class="brick" data-date="2026-10-21" data-count="10" style="animation-name:hit-2026-10-21">
     <title>2026-10-21 · 10 contribuciones</title>
-    <rect x="197" y="79" width="42" height="9" rx="1" fill="var(--l4)" />
-    <path class="edge" d="M199 80.5h38" />
+    <rect x="147" y="79" width="42" height="9" rx="1" fill="var(--l4)" />
+    <path class="edge" d="M149 80.5h38" />
   </g>
-  <rect class="slot" data-date="2026-10-22" x="216" y="100" width="4" height="2" />
-  <rect class="slot" data-date="2026-10-23" x="216" y="117" width="4" height="2" />
-  <rect class="slot" data-date="2026-10-24" x="216" y="134" width="4" height="2" />
-  <rect class="slot" data-date="2026-10-25" x="216" y="151" width="4" height="2" />
-  <rect class="slot" data-date="2026-10-26" x="266" y="49" width="4" height="2" />
-  <rect class="slot" data-date="2026-10-27" x="266" y="66" width="4" height="2" />
-  <rect class="slot" data-date="2026-10-28" x="266" y="83" width="4" height="2" />
-  <rect class="slot" data-date="2026-10-29" x="266" y="100" width="4" height="2" />
-  <rect class="slot" data-date="2026-10-30" x="266" y="117" width="4" height="2" />
-  <rect class="slot" data-date="2026-10-31" x="266" y="134" width="4" height="2" />
-  <rect class="slot" data-date="2026-11-01" x="266" y="151" width="4" height="2" />
-  <rect class="slot" data-date="2026-11-02" x="316" y="49" width="4" height="2" />
+  <rect class="slot" data-date="2026-10-22" x="166" y="100" width="4" height="2" />
+  <rect class="slot" data-date="2026-10-23" x="166" y="117" width="4" height="2" />
+  <rect class="slot" data-date="2026-10-24" x="166" y="134" width="4" height="2" />
+  <rect class="slot" data-date="2026-10-25" x="166" y="151" width="4" height="2" />
+  <rect class="slot" data-date="2026-10-26" x="216" y="49" width="4" height="2" />
+  <rect class="slot" data-date="2026-10-27" x="216" y="66" width="4" height="2" />
+  <rect class="slot" data-date="2026-10-28" x="216" y="83" width="4" height="2" />
+  <rect class="slot" data-date="2026-10-29" x="216" y="100" width="4" height="2" />
+  <rect class="slot" data-date="2026-10-30" x="216" y="117" width="4" height="2" />
+  <rect class="slot" data-date="2026-10-31" x="216" y="134" width="4" height="2" />
+  <rect class="slot" data-date="2026-11-01" x="216" y="151" width="4" height="2" />
+  <rect class="slot" data-date="2026-11-02" x="266" y="49" width="4" height="2" />
   <g class="brick" data-date="2026-11-03" data-count="3" style="animation-name:hit-2026-11-03">
     <title>2026-11-03 · 3 contribuciones</title>
-    <rect x="297" y="62" width="42" height="9" rx="1" fill="var(--l2)" />
-    <path class="edge" d="M299 63.5h38" />
+    <rect x="247" y="62" width="42" height="9" rx="1" fill="var(--l2)" />
+    <path class="edge" d="M249 63.5h38" />
   </g>
   <g class="brick" data-date="2026-11-04" data-count="1" style="animation-name:hit-2026-11-04">
     <title>2026-11-04 · 1 contribución</title>
-    <rect x="297" y="79" width="42" height="9" rx="1" fill="var(--l1)" />
-    <path class="edge" d="M299 80.5h38" />
+    <rect x="247" y="79" width="42" height="9" rx="1" fill="var(--l1)" />
+    <path class="edge" d="M249 80.5h38" />
   </g>
-  <rect class="slot" data-date="2026-11-05" x="316" y="100" width="4" height="2" />
-  <rect class="slot" data-date="2026-11-06" x="316" y="117" width="4" height="2" />
-  <rect class="slot" data-date="2026-11-07" x="316" y="134" width="4" height="2" />
-  <rect class="slot" data-date="2026-11-08" x="316" y="151" width="4" height="2" />
-  <rect class="slot" data-date="2026-11-09" x="366" y="49" width="4" height="2" />
-  <rect class="slot" data-date="2026-11-10" x="366" y="66" width="4" height="2" />
-  <rect class="slot" data-date="2026-11-11" x="366" y="83" width="4" height="2" />
+  <rect class="slot" data-date="2026-11-05" x="266" y="100" width="4" height="2" />
+  <rect class="slot" data-date="2026-11-06" x="266" y="117" width="4" height="2" />
+  <rect class="slot" data-date="2026-11-07" x="266" y="134" width="4" height="2" />
+  <rect class="slot" data-date="2026-11-08" x="266" y="151" width="4" height="2" />
+  <rect class="slot" data-date="2026-11-09" x="316" y="49" width="4" height="2" />
+  <rect class="slot" data-date="2026-11-10" x="316" y="66" width="4" height="2" />
+  <rect class="slot" data-date="2026-11-11" x="316" y="83" width="4" height="2" />
   <g class="brick" data-date="2026-11-12" data-count="2" style="animation-name:hit-2026-11-12">
     <title>2026-11-12 · 2 contribuciones</title>
-    <rect x="347" y="96" width="42" height="9" rx="1" fill="var(--l2)" />
-    <path class="edge" d="M349 97.5h38" />
+    <rect x="297" y="96" width="42" height="9" rx="1" fill="var(--l2)" />
+    <path class="edge" d="M299 97.5h38" />
   </g>
   <g class="brick" data-date="2026-11-13" data-count="1" style="animation-name:hit-2026-11-13">
     <title>2026-11-13 · 1 contribución</title>
-    <rect x="347" y="113" width="42" height="9" rx="1" fill="var(--l1)" />
-    <path class="edge" d="M349 114.5h38" />
+    <rect x="297" y="113" width="42" height="9" rx="1" fill="var(--l1)" />
+    <path class="edge" d="M299 114.5h38" />
   </g>
-  <rect class="slot" data-date="2026-11-14" x="366" y="134" width="4" height="2" />
-  <rect class="slot" data-date="2026-11-15" x="366" y="151" width="4" height="2" />
-  <rect class="slot" data-date="2026-11-16" x="416" y="49" width="4" height="2" />
-  <rect class="slot" data-date="2026-11-17" x="416" y="66" width="4" height="2" />
-  <rect class="slot" data-date="2026-11-18" x="416" y="83" width="4" height="2" />
-  <rect class="slot" data-date="2026-11-19" x="416" y="100" width="4" height="2" />
-  <rect class="slot" data-date="2026-11-20" x="416" y="117" width="4" height="2" />
-  <rect class="slot" data-date="2026-11-21" x="416" y="134" width="4" height="2" />
-  <rect class="slot" data-date="2026-11-22" x="416" y="151" width="4" height="2" />
-  <rect class="slot" data-date="2026-11-23" x="466" y="49" width="4" height="2" />
-  <rect class="slot" data-date="2026-11-24" x="466" y="66" width="4" height="2" />
-  <rect class="slot" data-date="2026-11-25" x="466" y="83" width="4" height="2" />
-  <rect class="slot" data-date="2026-11-26" x="466" y="100" width="4" height="2" />
-  <rect class="slot" data-date="2026-11-27" x="466" y="117" width="4" height="2" />
-  <rect class="slot" data-date="2026-11-28" x="466" y="134" width="4" height="2" />
-  <rect class="slot" data-date="2026-11-29" x="466" y="151" width="4" height="2" />
-  <rect class="slot" data-date="2026-11-30" x="516" y="49" width="4" height="2" />
+  <rect class="slot" data-date="2026-11-14" x="316" y="134" width="4" height="2" />
+  <rect class="slot" data-date="2026-11-15" x="316" y="151" width="4" height="2" />
+  <rect class="slot" data-date="2026-11-16" x="366" y="49" width="4" height="2" />
+  <rect class="slot" data-date="2026-11-17" x="366" y="66" width="4" height="2" />
+  <rect class="slot" data-date="2026-11-18" x="366" y="83" width="4" height="2" />
+  <rect class="slot" data-date="2026-11-19" x="366" y="100" width="4" height="2" />
+  <rect class="slot" data-date="2026-11-20" x="366" y="117" width="4" height="2" />
+  <rect class="slot" data-date="2026-11-21" x="366" y="134" width="4" height="2" />
+  <rect class="slot" data-date="2026-11-22" x="366" y="151" width="4" height="2" />
+  <rect class="slot" data-date="2026-11-23" x="416" y="49" width="4" height="2" />
+  <rect class="slot" data-date="2026-11-24" x="416" y="66" width="4" height="2" />
+  <rect class="slot" data-date="2026-11-25" x="416" y="83" width="4" height="2" />
+  <rect class="slot" data-date="2026-11-26" x="416" y="100" width="4" height="2" />
+  <rect class="slot" data-date="2026-11-27" x="416" y="117" width="4" height="2" />
+  <rect class="slot" data-date="2026-11-28" x="416" y="134" width="4" height="2" />
+  <rect class="slot" data-date="2026-11-29" x="416" y="151" width="4" height="2" />
+  <rect class="slot" data-date="2026-11-30" x="466" y="49" width="4" height="2" />
   <g class="brick" data-date="2026-12-01" data-count="3" style="animation-name:hit-2026-12-01">
     <title>2026-12-01 · 3 contribuciones</title>
-    <rect x="497" y="62" width="42" height="9" rx="1" fill="var(--l2)" />
-    <path class="edge" d="M499 63.5h38" />
+    <rect x="447" y="62" width="42" height="9" rx="1" fill="var(--l2)" />
+    <path class="edge" d="M449 63.5h38" />
   </g>
   <g class="brick" data-date="2026-12-02" data-count="1" style="animation-name:hit-2026-12-02">
     <title>2026-12-02 · 1 contribución</title>
-    <rect x="497" y="79" width="42" height="9" rx="1" fill="var(--l1)" />
-    <path class="edge" d="M499 80.5h38" />
+    <rect x="447" y="79" width="42" height="9" rx="1" fill="var(--l1)" />
+    <path class="edge" d="M449 80.5h38" />
   </g>
-  <rect class="slot" data-date="2026-12-03" x="516" y="100" width="4" height="2" />
-  <rect class="slot" data-date="2026-12-04" x="516" y="117" width="4" height="2" />
-  <rect class="slot" data-date="2026-12-05" x="516" y="134" width="4" height="2" />
-  <rect class="slot" data-date="2026-12-06" x="516" y="151" width="4" height="2" />
-  <rect class="slot" data-date="2026-12-07" x="566" y="49" width="4" height="2" />
-  <rect class="slot" data-date="2026-12-08" x="566" y="66" width="4" height="2" />
-  <rect class="slot" data-date="2026-12-09" x="566" y="83" width="4" height="2" />
-  <rect class="slot" data-date="2026-12-10" x="566" y="100" width="4" height="2" />
-  <rect class="slot" data-date="2026-12-11" x="566" y="117" width="4" height="2" />
-  <rect class="slot" data-date="2026-12-12" x="566" y="134" width="4" height="2" />
-  <rect class="slot" data-date="2026-12-13" x="566" y="151" width="4" height="2" />
-  <rect class="slot" data-date="2026-12-14" x="616" y="49" width="4" height="2" />
-  <rect class="slot" data-date="2026-12-15" x="616" y="66" width="4" height="2" />
+  <rect class="slot" data-date="2026-12-03" x="466" y="100" width="4" height="2" />
+  <rect class="slot" data-date="2026-12-04" x="466" y="117" width="4" height="2" />
+  <rect class="slot" data-date="2026-12-05" x="466" y="134" width="4" height="2" />
+  <rect class="slot" data-date="2026-12-06" x="466" y="151" width="4" height="2" />
+  <rect class="slot" data-date="2026-12-07" x="516" y="49" width="4" height="2" />
+  <rect class="slot" data-date="2026-12-08" x="516" y="66" width="4" height="2" />
+  <rect class="slot" data-date="2026-12-09" x="516" y="83" width="4" height="2" />
+  <rect class="slot" data-date="2026-12-10" x="516" y="100" width="4" height="2" />
+  <rect class="slot" data-date="2026-12-11" x="516" y="117" width="4" height="2" />
+  <rect class="slot" data-date="2026-12-12" x="516" y="134" width="4" height="2" />
+  <rect class="slot" data-date="2026-12-13" x="516" y="151" width="4" height="2" />
+  <rect class="slot" data-date="2026-12-14" x="566" y="49" width="4" height="2" />
+  <rect class="slot" data-date="2026-12-15" x="566" y="66" width="4" height="2" />
   <g class="brick" data-date="2026-12-16" data-count="2" style="animation-name:hit-2026-12-16">
     <title>2026-12-16 · 2 contribuciones</title>
-    <rect x="597" y="79" width="42" height="9" rx="1" fill="var(--l2)" />
-    <path class="edge" d="M599 80.5h38" />
+    <rect x="547" y="79" width="42" height="9" rx="1" fill="var(--l2)" />
+    <path class="edge" d="M549 80.5h38" />
   </g>
-  <rect class="slot" data-date="2026-12-17" x="616" y="100" width="4" height="2" />
-  <rect class="slot" data-date="2026-12-18" x="616" y="117" width="4" height="2" />
-  <rect class="slot" data-date="2026-12-19" x="616" y="134" width="4" height="2" />
-  <rect class="slot" data-date="2026-12-20" x="616" y="151" width="4" height="2" />
-  <rect class="slot" data-date="2026-12-21" x="666" y="49" width="4" height="2" />
-  <rect class="slot" data-date="2026-12-22" x="666" y="66" width="4" height="2" />
-  <rect class="slot" data-date="2026-12-23" x="666" y="83" width="4" height="2" />
-  <rect class="slot" data-date="2026-12-24" x="666" y="100" width="4" height="2" />
-  <rect class="slot" data-date="2026-12-25" x="666" y="117" width="4" height="2" />
-  <rect class="slot" data-date="2026-12-26" x="666" y="134" width="4" height="2" />
-  <rect class="slot" data-date="2026-12-27" x="666" y="151" width="4" height="2" />
+  <rect class="slot" data-date="2026-12-17" x="566" y="100" width="4" height="2" />
+  <rect class="slot" data-date="2026-12-18" x="566" y="117" width="4" height="2" />
+  <rect class="slot" data-date="2026-12-19" x="566" y="134" width="4" height="2" />
+  <rect class="slot" data-date="2026-12-20" x="566" y="151" width="4" height="2" />
+  <rect class="slot" data-date="2026-12-21" x="616" y="49" width="4" height="2" />
+  <rect class="slot" data-date="2026-12-22" x="616" y="66" width="4" height="2" />
+  <rect class="slot" data-date="2026-12-23" x="616" y="83" width="4" height="2" />
+  <rect class="slot" data-date="2026-12-24" x="616" y="100" width="4" height="2" />
+  <rect class="slot" data-date="2026-12-25" x="616" y="117" width="4" height="2" />
+  <rect class="slot" data-date="2026-12-26" x="616" y="134" width="4" height="2" />
+  <rect class="slot" data-date="2026-12-27" x="616" y="151" width="4" height="2" />
+  <rect class="slot" data-date="2026-12-28" x="666" y="49" width="4" height="2" />
   <g id="paddle" transform="translate(368 216)">
     <path class="paddle-base" d="M-30 0H30l3 3v3h-66V3Z" />
     <rect class="ice" x="-28" y="0" width="56" height="2" />
